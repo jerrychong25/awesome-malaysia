@@ -302,6 +302,7 @@ A curated list of awesome tech resources in Malaysia. By Communities For Communi
 - [WorldBank](https://data.worldbank.org/country/malaysia)
 ### Others
 - [Malaysia Artificial Intelligence (Malaysia AI)](https://github.com/malaysia-ai)
+- [Malaysia Public Holidays 2027 by State](https://github.com/malaysiacalender/malaysia-public-holidays-2027) - CSV and calendar (ICS) files from [Malaysia Calendar](https://malaysiacalender.com/malaysia-public-holiday-2027/)
 ## Contributing and License
 
 Kindly refer [Contribution Guidelines](CONTRIBUTING.md) guide for details.
